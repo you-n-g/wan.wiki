@@ -1,3 +1,3 @@
 # Plan
-[ ] Start command after another process ends or become idle
-[ ] Draw the workflow.
+- [ ] Start command after another process ends or become idle
+- [ ] Draw the workflow.
